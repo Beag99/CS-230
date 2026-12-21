@@ -1,5 +1,6 @@
 # CS-230
-SNHU Journal (CS-230)
+Keagan Streefkerk
+SNHU Journal (CS-230) 
 1. Briefly summarize The Gaming Room client and their software requirements. Who was the client? What type of software did they want you to design?
 
     The client was The Gaming Room. They wanted to expand their game, Draw It or Lose It, so it could run on multiple operating systems instead of just Android. The game needed to support multiple teams and players while keeping track of games and making sure everything had unique IDs.The client was The Gaming Room. They wanted to expand their game, Draw It or Lose It, so it could run on multiple operating systems instead of just Android. The game needed to support multiple teams and players while keeping track of games and making sure everything had unique IDs.
